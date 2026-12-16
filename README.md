@@ -1,6 +1,8 @@
 # 星潮 StarTide（startide）
 
 > 热点如潮，一网打尽。｜ 作者：HHXIP
+>
+> English README: [README.en.md](README.en.md)
 
 **一个跑在本地的多源热点雷达 Agent Skill**：一键聚合 10 个平台实时热榜，按你关注的领域做相关性打分，自动识别跨平台共振的话题，支持热点简报、选题推荐、热点池导出与跨天对比。纯 Python 3.9+ 标准库实现，**零第三方依赖**，可直接接入 Claude Code / Codex / 各类 AI Agent。
 
