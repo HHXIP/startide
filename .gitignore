@@ -1,0 +1,5 @@
+# 运行时生成的数据不入库
+data/
+drafts/
+__pycache__/
+*.pyc
